@@ -7,6 +7,8 @@
 [![Qdrant](https://img.shields.io/badge/Qdrant-vector_DB-FF6B00?style=flat&logo=qdrant&logoColor=white)](https://qdrant.tech/)
 [![Claude](https://img.shields.io/badge/Claude-AI-CC785C?style=flat&logo=anthropic&logoColor=white)](https://www.anthropic.com/)
 [![Docker](https://img.shields.io/badge/Docker-Compose-2496ED?style=flat&logo=docker&logoColor=white)](https://www.docker.com/)
+[![React](https://img.shields.io/badge/React_19-61DAFB?style=flat&logo=react&logoColor=black)](https://react.dev)
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)](https://typescriptlang.org)
 
 Production-grade **sports training diary** with an **AI neuro-coach** grounded on curated knowledge. Two client surfaces—**Telegram Mini App (TMA)** and a **web dashboard**—share one **async FastAPI** backend, vector search, and LLM orchestration.
 
@@ -93,7 +95,7 @@ See **[docs/architecture.md](docs/architecture.md)** for service-level detail, a
 | Layer | Technologies |
 |--------|----------------|
 | **Backend** | Python 3.11+, FastAPI, SQLAlchemy (async), Alembic, Pydantic v2, httpx |
-| **Frontend** | Telegram Mini App (JS/TS), web SPA (React), shared API contract |
+| **Frontend** | **React 19**, **TypeScript**, **Vite**, **Tailwind CSS**, **Zustand**, **recharts**, **framer-motion** (TMA + web SPA, shared API contract) |
 | **AI / data** | OpenAI (embeddings + small classifier model), Anthropic Claude, Qdrant |
 | **Infra** | Docker Compose, Redis, PostgreSQL, VPS, shell-based `deploy.sh` |
 
